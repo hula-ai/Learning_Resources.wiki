@@ -42,7 +42,7 @@ Please refer to [Lmod modules](https://www.rc.fas.harvard.edu/resources/document
 
 1. #### Run an application on maui:
 * On the login node, create a bash file named as **<slurm_scipt>.sh**, write down the amount of resource you need and the command you will use to run your application in this bash file. 
-* Execute this bash file by `sbatch ./<slurm_scipt>.sh`. Suppose you specified `#SBATCH -o result.o%j` in your bash file, then all output messages previously printed out to console will be saved in the result.o<number>. More details 
+* Execute this bash file by `sbatch ./<slurm_scipt>.sh`. Suppose you specified `#SBATCH -o result.o%j` in your bash file, then all output messages previously printed out to console will be saved in the result.o<number>. An example is given in the appendix.
 
 2. #### Pre-installed apps:
 * `module spider` will give as all modules currently available to the user. Then run `module load <app name>` to load it. Run `module list` to show all the loaded modules. And use `module unload <app name>` to unload it. <br /> 
