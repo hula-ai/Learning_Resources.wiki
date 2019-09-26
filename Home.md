@@ -1,5 +1,5 @@
 # GPU clusters
-This page contains information about using HULA GPU clusters. 
+This page contains basic information and instructions about using HULA GPU clusters. 
 
 ## Basic information
 ### maui
