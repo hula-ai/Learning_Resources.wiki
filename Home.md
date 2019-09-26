@@ -96,8 +96,8 @@ module load tensorflow/1.14.0
 python write_file.py
 ```
 3. Expected output after run `sbatch write.sh`:
-```
 In the new **output.txt** file, we can see the following contents:
+```
 Hello world!
 [ 0  1  2  3  4  5  6  7  8  9 10 11]
 [5]
