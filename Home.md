@@ -12,7 +12,18 @@ This page contains information about using HULA GPU clusters.
 * **Hostname:** `moana.ee.e.uh.edu`
 
 ## Instructions
+### Configurations
+1. Login to the server by `ssh <cougar_alias>@<server_host_name>` <br />
+   (e.g. login moana using account pyuan2: `ssh pyuan2@moana.ee.e.uh.edu` )
+2.
+
 ### Common commands
+1. `ssh <cougar_alias>@<server_host_name>` <br />
+   Run this command from local host. It will login to the remote server.
+2. `scp <file.txt> <cougar_alias>@<server_host_name>:</remote/directory/>` <br />
+   Run this command from local host. It will copy `file.txt` from local host to `/remote/directory/` on the 
+   remote server.
+
 
 ### Special for maui
 * #### Interaction mode:
