@@ -38,21 +38,23 @@ This page contains information about using HULA GPU clusters.
 ### Special for maui
 This cluster maui uses **Slurm** for the resource management. There are two type of nodes: **login nodes** and **compute nodes**. Login nodes can not detect GPU which means we are not supposed to run applications from login nodes. The login node is shown as **[<cougar_alias>@maui ]** while the compute node is shown as **[<cougar_alias>@compute-0-8 ]** in the terminal.
 
+Please refer to [Lmod modules](https://www.rc.fas.harvard.edu/resources/documentation/software-on-odyssey/intro/) and [Running Jobs](https://www.rc.fas.harvard.edu/resources/running-jobs/) for more information.
+
 1. #### Run an application on maui:
 * On the login node, create a bash file named as **<slurm_scipt>.sh**, write down the amount of resource you need and the command you will use to run your application in this bash file. 
-* Execute this bash file by `./<slurm_scipt>.sh`. All output is in 
+* Execute this bash file by `sbatch ./<slurm_scipt>.sh`. Suppose you specified `#SBATCH -o result.o%j` in your bash file, then all output messages previously printed out to console will be saved in the result.o<number>. More details 
 
-1. #### Pre-installed apps:
+2. #### Pre-installed apps:
 * `module spider` will give as all modules currently available to the user. Then run `module load <app name>` to load it. Run `module list` to show all the loaded modules. And use `module unload <app name>` to unload it. <br /> 
   (e.g. `module load matlab/r2019a` will load matlab, then you can use it by directly run `matlab` in the terminal)
 
-2. #### Interaction mode:
+3. #### Interaction mode:
 * `srun -N 1 --ntasks-per-node=1 --gres=gpu:2 -t 120:00:00 --mem-per-cpu=2048 --pty bash -l` will request specified amount of resources and bring us from login node to compute node. Run `exit` to get back to login node.
 
-3. #### Python-related modules:
+4. #### Python-related modules:
 * I do not recommend load python-related modules such as **pytorch** or **tensorflow** unless you do not need any other dependencies. Because **pytorch** module is installed with `_/share/apps/anaconda3-2019.03/bin/python_` and all other python-related modules including **tensorflow** are installed with `_/share/apps/anaconda3-2019.03-tf/bin/python_`. Because those two python interpreters are not under your home directory, you don't have the permission to install any other libraries. My suggestion is for those python-related modules, simply follow the steps in the **Configuration** section to install your own **anaconda3** and **python** interpreter under your own directory for the easy management.
 
-4. #### Install new module:
+5. #### Install new module:
 * To install any new module, please contact Jeffrey S Sarlo by [JSarlo@central.uh.edu](JSarlo@central.uh.edu)
 
 ## Notes
@@ -62,7 +64,7 @@ This cluster maui uses **Slurm** for the resource management. There are two type
 
 ## Appendix
 1. example of python script **write_file.py** I want to execute:
-import numpy as np
+```import numpy as np
 import tensorflow as tf
 
 A_tensor = tf.constant([5])
@@ -73,8 +75,9 @@ with open("output.txt", "w") as f:
     f.write("Hello world!\n")
     f.write(str(np.arange(12)) + "\n")
     f.write(str(A))
-
+```
 2. example bash file **write.sh**:
+```
 !/bin/bash
 
 #SBATCH -J write_test                   # Job name
@@ -91,10 +94,12 @@ with open("output.txt", "w") as f:
 
 module load tensorflow/1.14.0
 python write_file.py
-
-3. Expected output after run `./write.sh`:
+```
+3. Expected output after run `sbatch write.sh`:
+```
 In the new **output.txt** file, we can see the following contents:
 Hello world!
 [ 0  1  2  3  4  5  6  7  8  9 10 11]
 [5]
+```
 
