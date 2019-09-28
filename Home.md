@@ -20,7 +20,7 @@ This page contains basic information and instructions about using HULA GPU clust
 3. Run `scp ~/Download/Anaconda3-2019.07-Linux-x86_64.sh <cougar_alias>@<server_host_name>:/` <br />
    It will copy anaconda3 installer to your home depository on the server.
 4. In the previous terminal (logged in to the server), run `chmod 777 Anaconda3-2019.07-Linux-x86_64.sh && ./Anaconda3-2019.07-Linux-x86_64.sh` to run the installer.
-5. Add conda to the path by run `echo 'export PATH="~/anaconda3/bin:$PATH"' > .bashrc $$ source .bashrc`
+5. Add conda to the path by run `echo 'export PATH="~/anaconda3/bin:$PATH"' > .bashrc && source .bashrc`
 6. Use `conda create ...` & `conda activate ...` commands to create a new conda environment, and use `conda install ...` or `pip install ...` to install any packages you need. For more details, please refer [Manage conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 
 ### Common commands
