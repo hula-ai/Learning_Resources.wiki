@@ -17,7 +17,7 @@ This page contains basic information and instructions about using HULA GPU clust
    (e.g. login moana using account pyuan2: `ssh pyuan2@moana.ee.e.uh.edu` )
 2. Open a new terminal and download Anaconda3 installer from [anaconda distribution] 
    (https://www.anaconda.com/distribution/)
-3. Run `scp ~/Download/Anaconda3-2019.07-Linux-x86_64.sh <cougar_alias>@<server_host_name>:/` <br />
+3. Run `scp ~/Download/Anaconda3-2019.07-Linux-x86_64.sh <cougar_alias>@<server_host_name>:./` <br />
    It will copy anaconda3 installer to your home depository on the server.
 4. In the previous terminal (logged in to the server), run `chmod 777 Anaconda3-2019.07-Linux-x86_64.sh && ./Anaconda3-2019.07-Linux-x86_64.sh` to run the installer.
 5. Add conda to the path by run `echo 'export PATH="~/anaconda3/bin:$PATH"' >> .bashrc && source .bashrc`
