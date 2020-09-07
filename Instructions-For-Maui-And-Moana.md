@@ -1,32 +1,32 @@
 # Index
 ## 1. Instructions to Use Maui Cluster
-### 1.1 Getting Access To Maui
-### 1.2 Logging-In to the Maui Cluster
-#### 1.2.1 Maui Details
-#### 1.2.2 Getting Access to Linux OS
-#### 1.2.3 Login Using Ubuntu 20.04:
-### 1.3 Transferring Data to the Cluster 
-#### 1.3.1 Transferring files from local computer to the Cluster
-#### 1.3.2 Transferring files from remote cluster directory to the local computer
-### 1.4 Setting Up Environment for Machine Learning
-### 1.5 Running A Job on Maui Cluster
-#### 1.5.1 Scheduling Method
-#### 1.5.2 Interactive Method
+>### 1.1 Getting Access To Maui
+>### 1.2 Logging-In to the Maui Cluster
+>>#### 1.2.1 Maui Details
+>>#### 1.2.2 Getting Access to Linux OS
+>>#### 1.2.3 Login Using Ubuntu 20.04:
+>### 1.3 Transferring Data to the Cluster 
+>>#### 1.3.1 Transferring files from local computer to the Cluster
+>>#### 1.3.2 Transferring files from remote cluster directory to the local computer
+>### 1.4 Setting Up Environment for Machine Learning
+>### 1.5 Running A Job on Maui Cluster
+>>#### 1.5.1 Scheduling Method
+>>#### 1.5.2 Interactive Method
 ### 1.6 Examples
 ### 1.7 Reference
 
 ## 2. Instructions to Use Moana
-### 2.1 Getting Access To Moana
-### 2.2 Logging-In to the Moana Cluster
-#### 2.2.1 Moana Details
-#### 2.2.2 Getting Access to Linux OS 
-#### 2.2.3 Login Using Ubuntu 20.04:
-### 2.3 Transferring Data to the Cluster 
-#### 2.3.1 Transferring files from local computer to the Cluster
-#### 2.3.2 Transferring files from remote cluster directory to the local computer
-### 2.4 Setting Up Environment for Machine Learning
-### 2.5 Running A Job on Moana Cluster
-### 2.6 Examples
+>### 2.1 Getting Access To Moana
+>### 2.2 Logging-In to the Moana Cluster
+>>#### 2.2.1 Moana Details
+>>#### 2.2.2 Getting Access to Linux OS 
+>>#### 2.2.3 Login Using Ubuntu 20.04:
+>### 2.3 Transferring Data to the Cluster 
+>>#### 2.3.1 Transferring files from local computer to the Cluster
+>>#### 2.3.2 Transferring files from remote cluster directory to the local computer
+>### 2.4 Setting Up Environment for Machine Learning
+>### 2.5 Running A Job on Moana Cluster
+>### 2.6 Examples
 
 # 1. Instructions to Use Maui Cluster
 ## 1.1 Getting Access To Maui
