@@ -1,4 +1,4 @@
-# Index
+# Basic Instructions For Using Maui And Moana Clusters 
 ## 1. Instructions to Use Maui Cluster
 >### 1.1 Getting Access To Maui
 >### 1.2 Logging-In to the Maui Cluster
