@@ -1,5 +1,5 @@
 # This document covers some of the basic commands in Maui
-## For a better understanding of this document this document is covered in a Q&A Format
+## For better understanding and easy reading this document is covered in a Q&A Format
 
 ### 1. How to check the status of the task currently running in the cluster?
 To check the status of the task currently running in the cluster we can use the command `$ squeue`. Upon using this command we will get the status of the task running in the cluster as shown below:
