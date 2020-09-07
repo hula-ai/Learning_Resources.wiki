@@ -12,8 +12,8 @@
 >### 1.5 Running A Job on Maui Cluster
 >>#### 1.5.1 Scheduling Method
 >>#### 1.5.2 Interactive Method
-### 1.6 Examples
-### 1.7 Reference
+>### 1.6 Examples
+>### 1.7 Reference
 
 ## 2. Instructions to Use Moana
 >### 2.1 Getting Access To Moana
