@@ -53,6 +53,8 @@ Please refer to [Lmod modules](https://www.rc.fas.harvard.edu/resources/document
 
 4. #### Python-related modules:
 * I do not recommend load python-related modules such as **pytorch** or **tensorflow** unless you do not need any other dependencies. Because **pytorch** module is installed with `/share/apps/anaconda3-2019.03/bin/python` and all other python-related modules including **tensorflow** are installed with `/share/apps/anaconda3-2019.03-tf/bin/python`. Because those two python interpreters are not under your home directory, you don't have the permission to install any other libraries. My suggestion is for those python-related modules, simply follow the steps in the **Configuration** section to install your own **anaconda3** and **python** interpreter under your own directory for the easy management.
+* Check whether the GPU is correctly used in the training. If it is not used, the training could be very slow. Check the compatibility of the CUDA version and cuDNN version ([tensorflow](https://www.tensorflow.org/install/source#gpu)). If this error is seen:
+`2021-02-02 17:41:00.890910: W tensorflow/stream_executor/platform/default/dso_loader.cc:59] Could not load dynamic library 'libcudnn.so.7'; dlerror: libcudnn.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/slurm/lib64`. Run `module load cudatoolkit/10.0` or `module load cudatoolkit/10.1` to load the installed cuDNN library (if it is not installed on your anaconda environment).
 
 5. #### Install new module:
 * To install any new module, please contact Jeffrey S Sarlo by [JSarlo@central.uh.edu](JSarlo@central.uh.edu)
